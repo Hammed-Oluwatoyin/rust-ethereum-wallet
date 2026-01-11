@@ -1,0 +1,11 @@
+[workspace]
+members = ["app/backend","app/frontend", "app_config", "wallet/wallet_api", "wallet/wallet_app", "wallet/wallet_screens"]
+resolver = "2"
+
+[workspace.dependencies]
+web-sys = { version = "0.3.81", default-features = false }
+wonopui = { version = "0.0.7", default-features = false }
+yew = { version = "0.21.0", default-features = false }
+yew-router = "0.18.0"
+yewdux = "0.11.0"
+wasm-bindgen = "0.2.92"

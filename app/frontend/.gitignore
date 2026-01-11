@@ -1,0 +1,61 @@
+# =========================
+# Rust / Cargo
+# =========================
+/target
+**/*.rs.bk
+Cargo.lock
+
+# =========================
+# Build Artifacts
+# =========================
+# Trunk build directory
+/dist
+# wasm-pack build output
+/pkg
+# Bindings / generated files
+/generated
+# Trunk staging files
+/.trunk
+
+# =========================
+# Web / Frontend
+# =========================
+# Node-related (if using npm/yarn/pnpm for CSS or tooling)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Tailwind / build tools
+.postcssrc
+.vite/
+vite.config.*
+tailwind.config.*
+dist/
+build/
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+
+# =========================
+# OS / Misc
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+.env.*
+!.env.example
+
+# =========================
+# Trunk or wasm-pack specific caches
+# =========================
+.trunk/
+.wasm-pack/

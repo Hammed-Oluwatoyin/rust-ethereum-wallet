@@ -1,0 +1,14 @@
+[package]
+name = "frontend"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+web-sys = { workspace = true, features = ["Document", "HtmlDocument", "DomTokenList"] }
+wonopui = { workspace = true, features = ["everything", "ThemeProvider"] }
+yew = { workspace = true, features = ["csr"] }
+yew-router = { workspace = true }
+yewdux = { workspace = true }
+wasm-bindgen = { workspace = true }
+app_config = { path = "../../app_config" }
+wallet_screens = {path = "../../wallet/wallet_screens"}

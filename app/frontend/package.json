@@ -1,0 +1,12 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "tailwindcss -i ./tailwind.css -o ../../target/tailwindcss.txt --watch",
+    "build": "tailwindcss -i ./tailwind.css -o ../../target/tailwindcss.txt --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.16",
+    "tailwindcss": "^4.1.16"
+  }
+}

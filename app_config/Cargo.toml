@@ -1,0 +1,8 @@
+[package]
+name = "app_config"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+yew = {workspace  = true}
+yew-router = {workspace = true }

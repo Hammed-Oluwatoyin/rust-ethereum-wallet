@@ -1,0 +1,67 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# Yew / WASM
+/dist/
+/pkg/
+wasm-pack.log
+
+# Node modules (if using npm/yarn for bundling)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+*.wasm
+*.js
+*.js.map
+!webpack.config.js
+!rollup.config.js
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Trunk (Yew build tool)
+.trunk/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Debug files
+*.log
+debug/
+logs/
+
+# OS generated
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+
+# Coverage reports
+tarpaulin-report.html
+cobertura.xml
+lcov.info
+
+# Profiling
+*.profraw
+*.profdata
+
+# Documentation build
+/book/
+/docs/_build/
